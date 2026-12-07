@@ -1,0 +1,1 @@
+import Link from 'next/link';import {FormularioAuth} from '@/components/FormularioAuth';export default function Login(){return <section><h1 className="text-3xl font-bold text-center mb-6">Entrar no MusiCat</h1><FormularioAuth/><p className="text-center mt-5">Ainda não tem conta? <Link className="text-violeta font-bold" href="/cadastro">Cadastre-se</Link></p></section>}

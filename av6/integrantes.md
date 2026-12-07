@@ -1,0 +1,2 @@
+Rafaela Wagner dos Passos - desenvolvimento do miniworld, desenvolvimento do sistema e debuging.
+Karina Isabel Schlöesser - conceptualização e desenvolvimento do tema, idealização do design do frontend e tester.

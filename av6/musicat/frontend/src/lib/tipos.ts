@@ -1,0 +1,1 @@
+export type Publicacao = { id:number; nome?:string; titulo?:string; tipo?:string; status:string; descricao?:string; biografia?:string; nota_media?:number|null; total_avaliacoes?:number; autor?:{id:number;nome:string}; pode_editar?:boolean; pode_excluir?:boolean };

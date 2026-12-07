@@ -1,0 +1,2 @@
+import {api} from '@/lib/api';import {notFound} from 'next/navigation';import {FormularioEdicao} from '@/components/FormularioEdicao';
+export default async function Editar({params}:{params:{tipo:string,id:string}}){let item:any;try{item=await api(`${params.tipo}/${params.id}`)}catch{notFound()}if(!item.pode_editar)return <p>Você não tem permissão para editar esta publicação.</p>;return <section><h1 className="text-3xl font-bold mb-6">Editar publicação</h1><FormularioEdicao tipo={params.tipo} id={params.id} item={item}/></section>}

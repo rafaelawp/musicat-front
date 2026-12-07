@@ -1,0 +1,4 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+:root{color-scheme:light}*{box-sizing:border-box}body{margin:0;background:#f7f6fb;color:#171923;font-family:Arial,Helvetica,sans-serif}a{color:inherit;text-decoration:none}input,select,textarea{width:100%;border:1px solid #dedbe8;border-radius:10px;padding:11px;background:white}button,.botao{background:#7257d5;color:white;border:0;border-radius:10px;padding:10px 16px;font-weight:600;cursor:pointer}button.secundario{background:#ebe8f5;color:#33265f} .cartao{background:white;border:1px solid #eceaf2;border-radius:16px;padding:20px;box-shadow:0 5px 20px #17192308} .muted{color:#77738a}

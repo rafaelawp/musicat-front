@@ -1,0 +1,1 @@
+import {FormularioPublicacao} from '@/components/FormularioPublicacao';export default function Publicar({params}:{params:{tipo:string}}){return <section><h1 className="text-3xl font-bold mb-6">Publicar: {params.tipo}</h1><FormularioPublicacao tipo={params.tipo}/></section>}
